@@ -69,7 +69,7 @@ export default function TicketDiscussion() {
       <nav className="navbar navbar-dark custom-navbar">
         <div className="container">
           <span className="navbar-brand fw-bold">
-            🎫 Chandan System
+            🎫 Chandan Singh
           </span>
         </div>
       </nav>
